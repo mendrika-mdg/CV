@@ -189,23 +189,27 @@ p {
 
 .hero {
     width: 100%;
-    min-height: 100vh;
 
-    padding: 32px var(--page-padding);
+    padding:
+        clamp(70px, 8vh, 110px)
+        var(--page-padding)
+        clamp(80px, 9vh, 130px);
 }
 
 .hero-grid {
     width: 100%;
-    min-height: calc(100vh - 64px);
+    max-width: var(--content-width);
+
+    margin: 0 auto;
 
     display: grid;
     grid-template-columns:
-        minmax(0, 1.25fr)
-        minmax(280px, 0.75fr);
+        minmax(0, 1.35fr)
+        minmax(300px, 0.65fr);
 
     align-items: center;
 
-    gap: clamp(50px, 7vw, 120px);
+    gap: clamp(60px, 8vw, 140px);
 }
 
 .hero-text {
@@ -237,7 +241,7 @@ p {
     flex-wrap: wrap;
     justify-content: flex-start;
 
-    gap: 4px;
+    gap: 6px;
 
     background: rgba(255, 255, 255, 0.045);
 
@@ -249,16 +253,17 @@ p {
 }
 
 .hero-nav a {
-    padding: 10px 14px;
+    padding: 10px 13px;
 
     border-radius: 10px;
 
     color: rgba(255, 255, 255, 0.86);
 
-    font-size: 0.88rem;
+    font-size: 0.82rem;
     font-weight: 650;
 
     text-decoration: none;
+    white-space: nowrap;
 
     transition:
         background 0.2s ease,
@@ -292,12 +297,12 @@ p {
     width: 100%;
 
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
 }
 
 .profile-frame {
-    width: min(360px, 100%);
+    width: min(340px, 100%);
     aspect-ratio: 1;
 
     padding: 7px;
@@ -331,7 +336,7 @@ p {
 }
 
 
-/* Featured research and project */
+/* Featured research */
 
 .featured-section {
     display: grid;
@@ -357,7 +362,6 @@ p {
 
 .featured-media {
     width: 100%;
-    min-height: 480px;
 
     padding: 16px;
 
@@ -386,7 +390,6 @@ p {
 
     border-radius: 20px;
 }
-
 
 .research-live {
     margin-top: 18px;
@@ -427,38 +430,6 @@ p {
 
     font-size: 0.88rem;
     font-weight: 700;
-}
-
-.pancast-text p:not(.eyebrow) {
-    margin-bottom: 20px;
-}
-
-.btn {
-    display: inline-block;
-
-    padding: 13px 21px;
-
-    border-radius: 999px;
-
-    font-weight: 800;
-
-    text-decoration: none;
-
-    transition:
-        transform 0.2s ease,
-        background 0.2s ease;
-}
-
-.primary {
-    color: var(--bg-dark);
-
-    background: #ffffff;
-}
-
-.primary:hover {
-    background: var(--accent);
-
-    transform: translateY(-2px);
 }
 
 
@@ -843,12 +814,27 @@ p {
         --page-padding: clamp(28px, 4vw, 55px);
     }
 
+    .hero {
+        padding-top: 70px;
+        padding-bottom: 90px;
+    }
+
     .hero-grid {
         grid-template-columns:
             minmax(0, 1.15fr)
             minmax(250px, 0.85fr);
 
         gap: 50px;
+    }
+
+    .hero-nav a {
+        padding: 9px 11px;
+
+        font-size: 0.8rem;
+    }
+
+    .profile-frame {
+        width: min(310px, 100%);
     }
 
     .timeline-section,
@@ -881,10 +867,10 @@ p {
     }
 
     .hero {
-        min-height: auto;
-
-        padding-top: 0;
-        padding-bottom: 0;
+        padding:
+            65px
+            var(--page-padding)
+            80px;
     }
 
     .hero-grid,
@@ -896,10 +882,6 @@ p {
     }
 
     .hero-grid {
-        min-height: auto;
-
-        padding: 65px 0 80px;
-
         gap: 55px;
     }
 
@@ -924,22 +906,6 @@ p {
 
     .featured-media {
         min-height: auto;
-    }
-
-    .pancast-media {
-        min-height: 480px;
-    }
-
-    .featured-reverse .featured-media {
-        order: 2;
-    }
-
-    .featured-reverse .featured-text {
-        order: 1;
-    }
-
-    .pancast-image {
-        width: min(280px, 70vw);
     }
 
     .timeline-section,
@@ -980,13 +946,13 @@ p {
     }
 
     .hero {
-        padding-left: var(--page-padding);
-        padding-right: var(--page-padding);
+        padding:
+            55px
+            var(--page-padding)
+            65px;
     }
 
     .hero-grid {
-        padding: 55px 0 65px;
-
         gap: 45px;
     }
 
@@ -1033,14 +999,6 @@ p {
         padding: 12px;
 
         border-radius: 22px;
-    }
-
-    .pancast-media {
-        min-height: 420px;
-    }
-
-    .pancast-image {
-        width: min(240px, 70vw);
     }
 
     .publication-item {
@@ -1099,8 +1057,9 @@ p {
         --page-padding: 20px;
     }
 
-    .hero-grid {
+    .hero {
         padding-top: 45px;
+        padding-bottom: 60px;
     }
 
     h1 {
@@ -1161,16 +1120,6 @@ p {
 
     .research-image {
         border-radius: 14px;
-    }
-
-    .pancast-media {
-        min-height: 370px;
-    }
-
-    .pancast-image {
-        width: min(210px, 68vw);
-
-        border-radius: 24px;
     }
 
     .publication-item {
