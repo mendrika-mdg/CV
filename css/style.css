@@ -1196,3 +1196,39 @@ p {
         transition: none;
     }
 }
+
+.section.contact {
+    max-width: 850px;
+    margin-bottom: 35px;
+
+    padding: 24px 20px;
+
+    border-radius: 20px;
+}
+
+.contact .eyebrow {
+    margin-bottom: 8px;
+
+    font-size: 0.72rem;
+}
+
+.contact h2 {
+    margin-bottom: 0;
+
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+
+    letter-spacing: -0.04em;
+    line-height: 1.2;
+}
+
+.contact-links {
+    margin-top: 16px;
+
+    gap: 8px;
+}
+
+.contact-links a {
+    padding: 8px 16px;
+
+    font-size: 0.85rem;
+}
