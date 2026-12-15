@@ -31,7 +31,7 @@
 
     <div class="cursor-glow"></div>
 
-    <header class="hero">
+    <header class="hero" id="about">
 
         <section class="hero-grid">
 
@@ -57,16 +57,13 @@
 
                 <nav class="hero-nav" aria-label="Main navigation">
 
+                    <a href="#about">About</a>
                     <a href="#research">Research</a>
                     <a href="#publications">Publications</a>
-                    <a href="#experience">Experience</a>
                     <a href="#education">Education</a>
-                    <a href="#funding">Funding</a>
-                    <a href="#talks">Talks</a>
-                    <a href="#awards">Awards</a>
-                    <a href="#training">Training</a>
                     <a href="#skills">Skills</a>
-                    <a href="#leadership">Leadership</a>
+                    <a href="#leadership">Outreach</a>
+                    <a href="#news">News</a>
                     <a href="#contact">Contact</a>
                     <a
                         href="cv/Mendrika_CV.pdf"
@@ -101,99 +98,87 @@
     <main>
 
         <section
-            class="section featured-section research-showcase reveal"
+            class="section research-showcase reveal"
             id="research"
         >
 
-            <div class="featured-text research-text">
+            <div class="featured-section">
 
-                <p class="eyebrow">Featured Research</p>
+                <div class="featured-text research-text">
 
-                <h2>
-                    Object-based deep learning for storm nowcasting
-                </h2>
+                    <p class="eyebrow">Featured Research</p>
 
-                <p>
-                    I develop object-based deep learning methods for probabilistic
-                    convective-core nowcasting, using the physical and spatial
-                    properties of storms derived from satellite observations.
-                    My research has progressed from local predictions in West Africa
-                    to pan-African forecasts using Transformer-based architectures,
-                    with an emphasis on scalability and interpretability.
-                </p>
+                    <h2>
+                        Object-based deep learning for storm nowcasting
+                    </h2>
 
-                <p class="research-live">
-                    PANCAST, a live pan-African AI-based nowcasting system, is available on the
-                    <a
-                        href="https://africa-hydrology.ceh.ac.uk/nowcasting"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                    <p>
+                        I develop object-based deep learning methods for probabilistic
+                        convective-core nowcasting, using the physical and spatial
+                        properties of storms derived from satellite observations.
+                        My research has progressed from local predictions in West Africa
+                        to pan-African forecasts using Transformer-based architectures,
+                        with an emphasis on scalability and interpretability.
+                        I have also worked with Météo Madagascar and university partners
+                        to support the evaluation and uptake of PANCAST.
+                    </p>
+
+                    <p class="research-live">
+                        PANCAST, a live pan-African AI-based nowcasting system, is available on the
+                        <a
+                            href="https://africa-hydrology.ceh.ac.uk/nowcasting"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            UKCEH Nowcasting Portal ↗
+                        </a>
+                    </p>
+
+                </div>
+
+                <div class="featured-media">
+
+                    <img
+                        class="research-image"
+                        src="images/ncast-animation.gif"
+                        alt="NCAST storm nowcasting animation"
                     >
-                        UKCEH Nowcasting Portal ↗
-                    </a>
-                </p>
-
-            </div>
-
-            <div class="featured-media">
-
-                <img
-                    class="research-image"
-                    src="images/ncast-animation.gif"
-                    alt="NCAST storm nowcasting animation"
-                >
-
-            </div>
-
-        </section>
-
-
-        <section
-            class="section timeline-section reveal"
-            id="research-themes"
-        >
-
-            <div class="section-intro">
-
-                <p class="eyebrow">Research directions</p>
-
-                <h2>Storm dynamics &amp;<br>scientific evaluation</h2>
-
-            </div>
-
-            <div class="timeline-list">
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Ongoing</span>
-
-                    <div>
-
-                        <h3>Mesoscale convective system forecasting</h3>
-
-                        <p>
-                            Developing spatio-temporal graph neural networks using TOOCAN tracking datasets to forecast the evolution of mesoscale convective systems (MCSs) across Africa. The models account for storm histories and interactions between neighbouring systems.
-                        </p>
-
-                    </div>
 
                 </div>
 
-                <div class="timeline-item">
+            </div>
 
-                    <span class="timeline-date">2025–2026</span>
+            <div class="research-directions">
 
-                    <div>
+                <article class="research-card">
 
-                        <h3>Object-based evaluation of satellite storm products</h3>
+                    <p class="eyebrow">Ongoing research</p>
 
-                        <p>
-                            Led a WMO-funded pan-African intercomparison of satellite-derived convective cores, thunderstorm severity and Rapidly Developing Thunderstorm products, assessing their spatial correspondence with rainfall retrievals and lightning observations. The study contributed to technical reports and a journal manuscript in preparation.
-                        </p>
+                    <h3>Mesoscale convective system forecasting</h3>
 
-                    </div>
+                    <p>
+                        I am developing spatio-temporal graph neural networks using
+                        TOOCAN tracking datasets to forecast the evolution of
+                        mesoscale convective systems (MCSs) across Africa, accounting
+                        for storm histories and interactions between neighbouring systems.
+                    </p>
 
-                </div>
+                </article>
+
+                <article class="research-card">
+
+                    <p class="eyebrow">WMO-funded research</p>
+
+                    <h3>Object-based evaluation of satellite storm products</h3>
+
+                    <p>
+                        I led a pan-African intercomparison of satellite-derived
+                        convective cores, Thunderstorm Severity and Rapidly Developing
+                        Thunderstorm products, assessing their spatial correspondence
+                        with rainfall retrievals and lightning observations.
+                    </p>
+
+                </article>
 
             </div>
 
@@ -287,127 +272,6 @@
             </div>
 
         </section>
-
-
-        <section
-            class="section timeline-section reveal"
-            id="experience"
-        >
-
-            <div class="section-intro">
-
-                <p class="eyebrow">Experience</p>
-
-                <h2>Research &amp;<br>technical<br>experience</h2>
-
-            </div>
-
-            <div class="timeline-list">
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Dec 2025–Jul 2026</span>
-
-                    <div>
-
-                        <h3>Research Assistant</h3>
-
-                        <p>
-                            University of Leeds
-                        </p>
-
-                        <p>
-                            Led a WMO-funded pan-African intercomparison of satellite-derived storm detection products, contributing to technical reports for WMO and AINPP and a QJRMS manuscript in preparation.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Jul 2025–Jul 2026</span>
-
-                    <div>
-
-                        <h3>Research Software Developer</h3>
-
-                        <p>
-                            University of Leeds
-                        </p>
-
-                        <p>
-                            Developed and maintained PANCAST on the UKCEH nowcasting portal. Collaborated with Météo Madagascar, local stakeholders and university partners to support its evaluation and uptake.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">May–Jul 2025</span>
-
-                    <div>
-
-                        <h3>NC-International Visiting Scientist</h3>
-
-                        <p>
-                            UK Centre for Ecology &amp; Hydrology, Wallingford
-                        </p>
-
-                        <p>
-                            Extended a Transformer-based convective-core nowcasting framework from the western Sahel to the African domain, and compared object-based and image-based deep learning approaches.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Oct 2024–Apr 2025</span>
-
-                    <div>
-
-                        <h3>WISER-EWSA Nowcasting Testbed Coordinator</h3>
-
-                        <p>
-                            University of Leeds, Zambia Meteorological Department and Mozambique National Institute of Meteorology
-                        </p>
-
-                        <p>
-                            Coordinated daily synoptic briefings across three southern African hubs and intensive in-person testbeds in Zambia and Mozambique. Supported forecasters in using and evaluating nowcasting products, and analysed community feedback to improve standard operating procedures.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Sep–Nov 2022</span>
-
-                    <div>
-
-                        <h3>Full-Stack Developer Intern</h3>
-
-                        <p>
-                            Orange Digital Center Madagascar
-                        </p>
-
-                        <p>
-                            Developed full-stack web applications using MongoDB, Express.js, React and Node.js.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
 
 
         <section
@@ -511,322 +375,6 @@
 
 
         <section
-            class="section timeline-section reveal"
-            id="funding"
-        >
-
-            <div class="section-intro">
-
-                <p class="eyebrow">Funding</p>
-
-                <h2>Research funding<br>&amp; grants</h2>
-
-            </div>
-
-            <div class="timeline-list">
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2025–2026</span>
-
-                    <div>
-
-                        <h3>WMO — African Intercomparison of Satellite-Derived Storm Products</h3>
-
-                        <p>
-                            Researcher Co-Investigator · Total funding: CHF 17,519
-                        </p>
-
-                        <p>
-                            Wrote the successful funding proposal, developed the scientific case with support from the principal investigator, and managed scientific delivery, budgeting and reporting.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2025–2026</span>
-
-                    <div>
-
-                        <h3>University of Leeds — REF2029 Impact Case Funding</h3>
-
-                        <p>
-                            Researcher Co-Investigator · Total funding: £8,601
-                        </p>
-
-                        <p>
-                            Wrote successful funding proposals to the Faculty of Engineering and Physical Sciences for PANCAST development, deployment and stakeholder engagement in Madagascar.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">May–Jul 2025</span>
-
-                    <div>
-
-                        <h3>UKCEH — National Capability for Global Challenges Scheme</h3>
-
-                        <p>
-                            Visiting Scientist · Total funding: £2,714
-                        </p>
-
-                        <p>
-                            Awarded funding for a two-month research visit to UKCEH Wallingford, contributing to the QJRMS paper on convective-core nowcasting and the early stages of PANCAST development.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section
-            class="section timeline-section reveal"
-            id="talks"
-        >
-
-            <div class="section-intro">
-
-                <p class="eyebrow">Selected Talks</p>
-
-                <h2>Presentations</h2>
-
-            </div>
-
-            <div class="timeline-list">
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Jul 2026</span>
-
-                    <div>
-
-                        <h3>Royal Meteorological Society Weather and Climate Conference</h3>
-
-                        <p>
-                            Exeter · AI for convective storm nowcasting; also a panellist for “AI in Meteorology”.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">May 2026</span>
-
-                    <div>
-
-                        <h3>European Nowcasting and Weather Forecasting Conference</h3>
-
-                        <p>
-                            Copenhagen · Object-based deep learning for satellite-based convective-core nowcasting across Africa.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">Sep 2025</span>
-
-                    <div>
-
-                        <h3>EUMETSAT Meteorological Satellite Conference</h3>
-
-                        <p>
-                            Lyon · AI-based nowcasting tools and their evaluation in the WISER-EWSA testbed.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section
-            class="section timeline-section reveal"
-            id="awards"
-        >
-
-            <div class="section-intro">
-
-                <p class="eyebrow">Recognition</p>
-
-                <h2>Awards &amp;<br>recognition</h2>
-
-            </div>
-
-            <div class="timeline-list">
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2026</span>
-
-                    <div>
-
-                        <h3>Highly Commended — Community Impact and Innovation</h3>
-
-                        <p>
-                            Faculty of Engineering and Physical Sciences Partnership Awards, University of Leeds · Recognition for PANCAST.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2023</span>
-
-                    <div>
-
-                        <h3>Faculty of Engineering and Physical Sciences Scholarship</h3>
-
-                        <p>
-                            Fully funded PhD scholarship for students from sub-Saharan Africa at the University of Leeds.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2023</span>
-
-                    <div>
-
-                        <h3>AIMS–Tübingen Fellowship in Data Science &amp; AI</h3>
-
-                        <p>
-                            Fully funded research fellowship at the Max Planck Institute for Intelligent Systems, Tübingen.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2021</span>
-
-                    <div>
-
-                        <h3>Mastercard Foundation Scholarship</h3>
-
-                        <p>
-                            Full scholarship for MSc studies at AIMS South Africa and Stellenbosch University.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section
-            class="section timeline-section reveal"
-            id="training"
-        >
-
-            <div class="section-intro">
-
-                <p class="eyebrow">Professional development</p>
-
-                <h2>Additional<br>training</h2>
-
-            </div>
-
-            <div class="timeline-list">
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2025</span>
-
-                    <div>
-
-                        <h3>ELLIS Summer School on AI for Earth and Climate Science</h3>
-
-                        <p>
-                            Friedrich Schiller University Jena, Germany.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2025</span>
-
-                    <div>
-
-                        <h3>WCRP Global KM-Scale Hackathon</h3>
-
-                        <p>
-                            University of Oxford · MCS tracking in kilometre-scale numerical weather prediction simulations.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2024</span>
-
-                    <div>
-
-                        <h3>Oxford Machine Learning Summer School</h3>
-
-                        <p>
-                            AI for Global Goals.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <span class="timeline-date">2024</span>
-
-                    <div>
-
-                        <h3>Stochastic Numerics and Statistical Learning</h3>
-
-                        <p>
-                            King Abdullah University of Science and Technology, Saudi Arabia.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section
             class="section cv-skills-section reveal"
             id="skills"
         >
@@ -918,7 +466,6 @@
         </section>
 
 
-
         <section
             class="section editorial-section reveal"
             id="leadership"
@@ -926,13 +473,10 @@
 
             <div class="section-intro">
 
-                <p class="eyebrow">
-                    Leadership &amp; Outreach
-                </p>
+                <p class="eyebrow">Scientific community</p>
 
                 <h2>
-                    Beyond<br>
-                    research
+                    Leadership &amp;<br>outreach
                 </h2>
 
             </div>
@@ -985,9 +529,9 @@
                     </div>
 
                     <p class="item-description">
-                        Chair a monthly scientific forum bringing together researchers
-                        and meteorological services from the University of Leeds
-                        and international partner institutions.
+                        I chair a monthly scientific forum connecting researchers
+                        and meteorological services from Leeds and international
+                        partner institutions.
                     </p>
 
                 </article>
@@ -1012,8 +556,30 @@
                     </div>
 
                     <p class="item-description">
-                        Member of the permanent organising committee, leading
+                        As a member of the permanent organising committee, I lead
                         the annual hackathon and poster sessions.
+                    </p>
+
+                </article>
+
+
+                <article class="editorial-item">
+
+                    <span class="item-number">04</span>
+
+                    <div class="item-title">
+
+                        <p class="item-meta">2024–2025</p>
+
+                        <h3>WISER-EWSA Nowcasting Testbeds</h3>
+
+                    </div>
+
+                    <p class="item-description">
+                        I coordinated synoptic briefings across three southern African
+                        hubs and in-person testbeds in Zambia and Mozambique, working
+                        with forecasters to evaluate nowcasting tools and improve
+                        operational procedures.
                     </p>
 
                 </article>
@@ -1023,15 +589,110 @@
         </section>
 
 
+        <section
+            class="section timeline-section reveal"
+            id="news"
+        >
+
+            <div class="section-intro">
+
+                <p class="eyebrow">Recent activities</p>
+
+                <h2>News &amp;<br>highlights</h2>
+
+            </div>
+
+            <div class="timeline-list">
+
+                <div class="timeline-item">
+
+                    <span class="timeline-date">2026</span>
+
+                    <div>
+
+                        <h3>Highly Commended — Community Impact and Innovation</h3>
+
+                        <p>
+                            Recognition for PANCAST at the University of Leeds Faculty of Engineering and Physical Sciences Partnership Awards.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <span class="timeline-date">Jul 2026</span>
+
+                    <div>
+
+                        <h3>Royal Meteorological Society Weather and Climate Conference</h3>
+
+                        <p>
+                            Exeter · Presented research on AI for convective storm nowcasting and joined the “AI in Meteorology” panel.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <span class="timeline-date">May 2026</span>
+
+                    <div>
+
+                        <h3>European Nowcasting and Weather Forecasting Conference</h3>
+
+                        <p>
+                            Copenhagen · Presented object-based deep learning for satellite-based convective-core nowcasting across Africa.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <span class="timeline-date">Sep 2025</span>
+
+                    <div>
+
+                        <h3>EUMETSAT Meteorological Satellite Conference</h3>
+
+                        <p>
+                            Lyon · Presented AI-based nowcasting tools and their evaluation in the WISER-EWSA testbed.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <span class="timeline-date">2025</span>
+
+                    <div>
+
+                        <h3>WCRP Global KM-Scale Hackathon</h3>
+
+                        <p>
+                            University of Oxford · Explored MCS tracking in kilometre-scale numerical weather prediction simulations.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
 
         <section
             class="section contact reveal"
             id="contact"
         >
-
-            <p class="eyebrow">
-                Contact
-            </p>
 
             <h2>
                 Get in touch
